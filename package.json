@@ -1,0 +1,19 @@
+{
+  "name": "real-home-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "Chatbot WhatsApp + Panel para REAL HOME S.R.L.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-session": "^1.18.0"
+  }
+}

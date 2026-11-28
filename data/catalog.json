@@ -1,0 +1,311 @@
+{
+  "empresa": "REAL HOME S.R.L.",
+  "mensaje_bienvenida": "Soy tu asistente. Tenemos terrenos en Achica Arriba (Valle Real y Santa Teresa), Achocalla y Llojeta. ¿Qué terreno te interesa?",
+  "urbanizaciones": [
+    {
+      "id": "valle-real",
+      "nombre": "VALLE REAL",
+      "zona": "Achica Arriba",
+      "descripcion": "Urbanización VALLE REAL en Achica Arriba.",
+      "nota": "El contrato Compra venta se realizará únicamente en moneda nacional, las mensualidades son fijas sin variaciones.",
+      "lotes": [
+        {
+          "id": "A-1",
+          "mzno": "A",
+          "lote": "1",
+          "ubicacion": "Esquina",
+          "superficie": "240,06 m2",
+          "precio_contado_bs": 77000,
+          "precio_plazos_bs": null,
+          "tiempo_meses": 6,
+          "cuota_inicial_bs": 38500,
+          "mensualidad_bs": null,
+          "estado": "disponible"
+        },
+        {
+          "id": "A-4",
+          "mzno": "A",
+          "lote": "4",
+          "ubicacion": "Esquina",
+          "superficie": "242,04 m2",
+          "precio_contado_bs": 77000,
+          "precio_plazos_bs": null,
+          "tiempo_meses": 6,
+          "cuota_inicial_bs": 38500,
+          "mensualidad_bs": null,
+          "estado": "disponible"
+        },
+        {
+          "id": "A-5",
+          "mzno": "A",
+          "lote": "5",
+          "ubicacion": "Central",
+          "superficie": "241,12 m2",
+          "precio_contado_bs": 70000,
+          "precio_plazos_bs": 77000,
+          "tiempo_meses": 30,
+          "cuota_inicial_bs": 24500,
+          "mensualidad_bs": 1750,
+          "estado": "disponible"
+        },
+        {
+          "id": "A-6",
+          "mzno": "A",
+          "lote": "6",
+          "ubicacion": "Esquina",
+          "superficie": "240,59 m2",
+          "precio_contado_bs": 77000,
+          "precio_plazos_bs": null,
+          "tiempo_meses": 6,
+          "cuota_inicial_bs": 38500,
+          "mensualidad_bs": null,
+          "estado": "disponible"
+        },
+        {
+          "id": "A-7",
+          "mzno": "A",
+          "lote": "7",
+          "ubicacion": "Central",
+          "superficie": "240,36 m2",
+          "precio_contado_bs": 70000,
+          "precio_plazos_bs": 77000,
+          "tiempo_meses": 30,
+          "cuota_inicial_bs": 24500,
+          "mensualidad_bs": 1750,
+          "estado": "disponible"
+        },
+        {
+          "id": "B-1",
+          "mzno": "B",
+          "lote": "1",
+          "ubicacion": "Esquina",
+          "superficie": "240,38 m2",
+          "precio_contado_bs": 77000,
+          "precio_plazos_bs": null,
+          "tiempo_meses": 3,
+          "cuota_inicial_bs": 38500,
+          "mensualidad_bs": null,
+          "estado": "disponible"
+        },
+        {
+          "id": "B-2",
+          "mzno": "B",
+          "lote": "2",
+          "ubicacion": "Central",
+          "superficie": "240,61 m2",
+          "precio_contado_bs": 70000,
+          "precio_plazos_bs": 77000,
+          "tiempo_meses": 30,
+          "cuota_inicial_bs": 24500,
+          "mensualidad_bs": 1750,
+          "estado": "disponible"
+        }
+      ]
+    },
+    {
+      "id": "santa-teresa",
+      "nombre": "SANTA TERESA",
+      "zona": "Achica Arriba",
+      "descripcion": "Urbanización SANTA TERESA en Achica Arriba.",
+      "nota": "El contrato Compra venta se realizará únicamente en moneda nacional, las mensualidades son fijas sin variaciones.",
+      "lotes": [
+        {
+          "id": "A-1",
+          "mzno": "A",
+          "lote": "1",
+          "ubicacion": "Avenida/Esquina",
+          "superficie": "303,46 m2",
+          "precio_contado_bs": 53000,
+          "precio_plazos_bs": null,
+          "tiempo_meses": 6,
+          "cuota_inicial_bs": 26500,
+          "mensualidad_bs": null,
+          "estado": "disponible"
+        },
+        {
+          "id": "A-2",
+          "mzno": "A",
+          "lote": "2",
+          "ubicacion": "Central",
+          "superficie": "268,88 m2",
+          "precio_contado_bs": 27500,
+          "precio_plazos_bs": 38500,
+          "tiempo_meses": 36,
+          "cuota_inicial_bs": 8000,
+          "mensualidad_bs": 850,
+          "estado": "disponible"
+        },
+        {
+          "id": "A-3",
+          "mzno": "A",
+          "lote": "3",
+          "ubicacion": "Central",
+          "superficie": "266,57 m2",
+          "precio_contado_bs": 27500,
+          "precio_plazos_bs": 38500,
+          "tiempo_meses": 36,
+          "cuota_inicial_bs": 8000,
+          "mensualidad_bs": 850,
+          "estado": "disponible"
+        },
+        {
+          "id": "A-4",
+          "mzno": "A",
+          "lote": "4",
+          "ubicacion": "Central",
+          "superficie": "285,64 m2",
+          "precio_contado_bs": 27500,
+          "precio_plazos_bs": 38500,
+          "tiempo_meses": 36,
+          "cuota_inicial_bs": 8000,
+          "mensualidad_bs": 850,
+          "estado": "disponible"
+        },
+        {
+          "id": "A-11",
+          "mzno": "A",
+          "lote": "11",
+          "ubicacion": "Central",
+          "superficie": "240,12 m2",
+          "precio_contado_bs": 27500,
+          "precio_plazos_bs": 38500,
+          "tiempo_meses": 36,
+          "cuota_inicial_bs": 8000,
+          "mensualidad_bs": 850,
+          "estado": "disponible"
+        },
+        {
+          "id": "A-12",
+          "mzno": "A",
+          "lote": "12",
+          "ubicacion": "Central",
+          "superficie": "240,53 m2",
+          "precio_contado_bs": 27500,
+          "precio_plazos_bs": 38500,
+          "tiempo_meses": 36,
+          "cuota_inicial_bs": 8000,
+          "mensualidad_bs": 850,
+          "estado": "disponible"
+        },
+        {
+          "id": "A-13",
+          "mzno": "A",
+          "lote": "13",
+          "ubicacion": "Central",
+          "superficie": "240,19 m2",
+          "precio_contado_bs": 27500,
+          "precio_plazos_bs": 38500,
+          "tiempo_meses": 36,
+          "cuota_inicial_bs": 8000,
+          "mensualidad_bs": 850,
+          "estado": "disponible"
+        },
+        {
+          "id": "A-14",
+          "mzno": "A",
+          "lote": "14",
+          "ubicacion": "Central",
+          "superficie": "240,78 m2",
+          "precio_contado_bs": 27500,
+          "precio_plazos_bs": 38500,
+          "tiempo_meses": 36,
+          "cuota_inicial_bs": 8000,
+          "mensualidad_bs": 850,
+          "estado": "disponible"
+        }
+      ]
+    },
+    {
+      "id": "achocalla",
+      "nombre": "ACHOCALLA",
+      "zona": "Achocalla",
+      "descripcion": "Lotes en Achocalla. Oferta en dólar con equivalente en Bs. 7.- al contado.",
+      "nota": "Solo los lotes de esta lista se ofertan en moneda dólar americano con el equivalente en moneda nacional al tipo de cambio Bs. 7.- ya que son lotes al contado.",
+      "lotes": [
+        {
+          "id": "Achocalla Lote 1",
+          "mzno": "",
+          "lote": "1",
+          "ubicacion": "Achocalla Lote 1",
+          "superficie": "228,50 m2",
+          "precio_usd": 18000,
+          "precio_bs": 126000,
+          "cuota_inicial_usd": 10000,
+          "tiempo_meses": 1,
+          "estado": "disponible"
+        },
+        {
+          "id": "Achocalla Lote 2",
+          "mzno": "",
+          "lote": "2",
+          "ubicacion": "Achocalla Lote 2",
+          "superficie": "949,51 m2",
+          "precio_usd": 25000,
+          "precio_bs": 175000,
+          "cuota_inicial_usd": 15000,
+          "tiempo_meses": 1,
+          "estado": "disponible"
+        },
+        {
+          "id": "Achocalla Lote 3",
+          "mzno": "",
+          "lote": "3",
+          "ubicacion": "Achocalla Lote 3",
+          "superficie": "934,02 m2",
+          "precio_usd": 25000,
+          "precio_bs": 175000,
+          "cuota_inicial_usd": 15000,
+          "tiempo_meses": 1,
+          "estado": "disponible"
+        }
+      ]
+    },
+    {
+      "id": "llojeta",
+      "nombre": "LLOJETA",
+      "zona": "Llojeta",
+      "descripcion": "Lote en Llojeta. Oferta en dólar con equivalente en Bs. 7.- al contado.",
+      "nota": "Solo los lotes de esta lista se ofertan en moneda dólar americano con el equivalente en moneda nacional al tipo de cambio Bs. 7.- ya que son lotes al contado.",
+      "lotes": [
+        {
+          "id": "Llojeta",
+          "mzno": "",
+          "lote": "",
+          "ubicacion": "Llojeta",
+          "superficie": "307,00 m2",
+          "precio_usd": 155000,
+          "precio_bs": 1085000,
+          "cuota_inicial_usd": null,
+          "tiempo_meses": null,
+          "estado": "disponible"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "pregunta": "¿Tienen papeles / documentos?",
+      "respuesta": "Sí, nuestros terrenos cuentan con documentación en regla. El asesor te puede enviar la documentación y ubicación exacta por WhatsApp."
+    },
+    {
+      "pregunta": "¿Se puede pagar a cuotas?",
+      "respuesta": "En Achica Arriba sí. Valle Real y Santa Teresa tienen opción al contado y a plazos con cuota inicial y mensualidades fijas sin variaciones. En Achocalla y Llojeta son lotes al contado en dólares."
+    },
+    {
+      "pregunta": "¿Puedo visitar el terreno?",
+      "respuesta": "¡Claro! Coordinamos visita con un asesor. Dime qué urbanización te interesa y qué día puedes."
+    },
+    {
+      "pregunta": "¿Dónde quedan?",
+      "respuesta": "Tenemos en Achica Arriba (Valle Real y Santa Teresa), Achocalla y Llojeta, La Paz."
+    },
+    {
+      "pregunta": "¿Cómo reservo?",
+      "respuesta": "Para reservar, déjame tu nombre, tu teléfono y tu presupuesto y un asesor te contacta para confirmar disponibilidad y reserva."
+    },
+    {
+      "pregunta": "¿En qué moneda es el contrato?",
+      "respuesta": "En Achica Arriba el contrato se realiza únicamente en moneda nacional (Bs.), las mensualidades son fijas sin variaciones. En Achocalla y Llojeta la oferta es en dólar americano con equivalente en Bs. al tipo de cambio Bs. 7.-"
+    }
+  ]
+}
