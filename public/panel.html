@@ -14,6 +14,23 @@ table{width:100%;border-collapse:collapse;background:#fff}th,td{padding:11px 12p
 .msg-row{display:flex;flex-direction:column;max-width:82%;margin:3px 0}.msg-row.in{align-self:flex-start}.msg-row.out{align-self:flex-end;align-items:flex-end}.msg-row.system{align-self:center;max-width:92%;margin:10px 0}.msg-label{font-size:11px;font-weight:800;margin:0 4px 3px;color:#555}.msg-label.mine{color:#0F3D2E}.msg-bubble{padding:9px 12px;border-radius:14px;font-size:13px;line-height:1.45; .msg-bubble{background:#fff;color:#1A1A1A;border-bottom-left-radius:4px;position:relative}.msg-row.out .msg-bubble{background:#0F3D2E;color:#fff;border-bottom-right-radius:4px}.msg-row.system .msg-bubble{background:#FFE9A8;color:#5A3E00;border-radius:999px;font-size:12.5px;font-weight:700;text-align:center;padding:8px 14px}.msg-time{font-size:11px;color:#888;margin-top:4px;padding:0 4px}.msg-row.out .msg-time{color:#6A8A7A}
 .chat-input-area{padding:12px 14px;background:#F7F3EA;border-top:1px solid #E8E0D0}.chat-input-row{display:flex;gap:10px;align-items:center}.chat-input-row input{margin:0;flex:1;padding:13px 16px;border-radius:999px;background:#fff;font-size:14.5px}.hint{font-size:10.5px;color:#888;margin-top:6px}.hint b{color:#0F3D2E}.legend{display:flex;gap:12px;flex-wrap:wrap;margin:10px 0 0;font-size:12.5px;color:#666}.legend i{width:12px;height:12px;display:inline-block;border-radius:4px;vertical-align:middle;margin-right:4px}.legend .dot-green{background:#0F3D2E}.legend .dot-white{background:#fff;border:1px solid #DDD}
 .toast{position:fixed;bottom:20px;right:20px;background:#0F3D2E;color:#fff;padding:14px 18px;border-radius:14px;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.25);z-index:99;display:none;max-width:340px}.toast.show{display:block;animation:slideIn .3s}@keyframes slideIn{from{transform:translateY(20px);opacity:0}to{transform:translateY(0);opacity:1}}
+/* --- ARREGLO: que no se salga del borde --- */
+.chat-header{flex-wrap:nowrap !important}
+.chat-header > div:nth-child(2){min-width:0;flex:1}
+#chatHead,#chatSub{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+#chatHead{font-size:14px}
+#chatSub{font-size:11.5px}
+.chat-header .chip,.chat-header button{flex-shrink:0;white-space:nowrap}
+
+.chat-input-row{flex-wrap:nowrap !important}
+.chat-input-row input{width:auto !important;flex:1;min-width:0}
+.chat-input-row button{flex-shrink:0}
+
+.msg-row.out{align-self:flex-end}
+.msg-row.out .msg-bubble{background:#0F3D2E !important;color:#fff !important;text-align:left}
+.msg-row.in .msg-bubble{background:#fff !important;color:#1A1A1A !important;text-align:left}
+.chat-card{height:540px;max-width:100%;overflow:hidden}
+.chat-body{padding:12px}
 </style></head><body>
 <div class='top'><div class='top-left'><img src='/logo.jpg' class='top-logo' alt='REAL HOME'><div><b>REAL HOME S.R.L.</b><small>Tu espacio de ventas • Achica Arriba • Achocalla • Llojeta</small></div></div><div style='display:flex;gap:8px;align-items:center'><span class='pill' id='userBadge'>Bienvenido</span><button class='btn btn-white' onclick='logout()'>Salir</button></div></div>
 <div id='loginWrap'><div class='loginCard'><img src='/logo.jpg' class='login-logo' alt='REAL HOME S.R.L.'><span class='badge'>REAL HOME S.R.L. • La Paz - Bolivia</span><h1>Hola, bienvenido</h1><p style='color:#666'>Ingresa para ver tus clientes, tus chats y tus terrenos.</p><input id='u' placeholder='Tu usuario'><input id='p' type='password' placeholder='Tu contraseña'><button class='btn btn-green' style='width:100%;margin-top:8px' onclick='doLogin()'>Entrar a REAL HOME →</button><p id='loginErr' style='color:#C0392B'></p><p style='font-size:12px;color:#999'>Construyendo Sueños 🏡</p></div></div>
