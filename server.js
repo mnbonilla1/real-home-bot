@@ -62,14 +62,11 @@ async function sendWhatsApp(to, payload){
 }
 async function send(to, text){ return sendWhatsApp(to, { type:'text', text:{ body: text.slice(0,4000) } }); }
 async function sendBotones(to, bodyText, botones){
-  const ok = await sendWhatsApp(to, { type:'interactive', interactive:{ type:'button', body:{ text: bodyText.slice(0,1024) }, action:{ buttons: botones.map(b=>({ type:'reply', reply:{ id:b.id, title:b.title.slice(0,20) } })) } } });
-  try{ saveMessage(to,'out', bodyText + '  [ ' + botones.map(b=>b.title).join(' | ') + ' ]'); }catch(e){}
-  return ok;
+  // botones max 3: [{id, title}]
+  return sendWhatsApp(to, { type:'interactive', interactive:{ type:'button', body:{ text: bodyText.slice(0,1024) }, action:{ buttons: botones.map(b=>({ type:'reply', reply:{ id:b.id, title:b.title.slice(0,20) } })) } } });
 }
 async function sendLista(to, bodyText, botonTexto, secciones){
-  const ok = await sendWhatsApp(to, { type:'interactive', interactive:{ type:'list', body:{ text: bodyText.slice(0,1024) }, footer:{ text:'REAL HOME S.R.L. 🏡' }, action:{ button: botonTexto, sections: secciones } } });
-  try{ const rows=[]; (secciones||[]).forEach(s=> (s.rows||[]).forEach(r=> rows.push(r.title))); saveMessage(to,'out', bodyText + '  [ ' + rows.join(' | ') + ' ]'); }catch(e){}
-  return ok;
+  return sendWhatsApp(to, { type:'interactive', interactive:{ type:'list', body:{ text: bodyText.slice(0,1024) }, footer:{ text:'REAL HOME S.R.L. 🏡' }, action:{ button: botonTexto, sections: secciones } } });
 }
 async function sendMenuPrincipal(to){
   return sendLista(to, '¿Qué quieres hacer? Elige una opción 👇', 'Ver opciones', [{ title:'REAL HOME S.R.L.', rows:[
@@ -356,6 +353,19 @@ app.post('/api/conversations/:phone/return-to-bot', requireAuth, async (req,res)
     try{ saveMessage(phone,'out', msg); }catch(e){}
     await sendMenuPrincipal(phone);
   }catch(e){ console.error('return-to-bot error', e); }
+  res.json({ok:true});
+});
+// BORRAR CHAT - ESTO FALTABA Y POR ESO DABA 404
+app.delete('/api/conversations/:phone', requireAuth, (req,res)=>{
+  const phone = req.params.phone;
+  try{ db.prepare('DELETE FROM messages WHERE phone=?').run(phone); }catch(e){}
+  try{ db.prepare('DELETE FROM conversations WHERE phone=?').run(phone); }catch(e){}
+  res.json({ok:true});
+});
+app.delete('/api/conversations/:phone/messages', requireAuth, (req,res)=>{
+  const phone = req.params.phone;
+  try{ db.prepare('DELETE FROM messages WHERE phone=?').run(phone); }catch(e){}
+  try{ db.prepare("UPDATE conversations SET last_message='', updated_at=CURRENT_TIMESTAMP WHERE phone=?").run(phone); }catch(e){}
   res.json({ok:true});
 });
 app.get('/api/leads', requireAuth, (req,res)=>{
